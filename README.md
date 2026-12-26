@@ -1,7 +1,5 @@
 # Paint for MacOS
 
-<img src="Assets/icon.png" width="128" alt="Paint icon">
-
 **A simple, free, classic-style drawing app for Mac.** No account, no subscription: just open it and draw.
 
 ## Features
